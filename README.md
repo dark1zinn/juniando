@@ -4,7 +4,7 @@ Comunidade para devs em começo de carreira.
 
 ## Situação
 
-O projeto está no começo: as telas estão sendo desenhadas e **ainda não há código** em `frontend/` nem em `backend/`. É um bom momento para participar desde a base.
+O projeto está no começo: as telas estão sendo desenhadas, `frontend/` tem só a base do Next.js e **ainda não há código** em `backend/`. É um bom momento para participar desde a base.
 
 ## Stack
 
@@ -16,6 +16,23 @@ O projeto está no começo: as telas estão sendo desenhadas e **ainda não há 
 
 - `frontend/`: aplicação Next.js
 - `backend/`: API Express.js
+
+## Como rodar o front-end
+
+Você precisa do Node.js 20.9 ou mais recente.
+
+```bash
+cd frontend
+npm install
+cp .env.example .env.local
+npm run dev
+```
+
+Abra http://localhost:3000.
+
+A variável `NEXT_PUBLIC_API_URL`, em `.env.local`, define a URL da API. A API ainda não existe, e o front-end abre sem ela.
+
+Antes de abrir um PR, rode `npm run lint` e `npm run build`.
 
 ## Telas
 
