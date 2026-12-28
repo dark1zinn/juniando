@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Brand } from "@/components/Brand";
 import { ContributorGrid } from "@/components/ContributorGrid";
 import { contributors } from "@/lib/contributors";
+import { COMMUNITY_URL } from "@/lib/links";
 
 export const metadata: Metadata = { title: "Quem somos" };
 
@@ -28,6 +29,14 @@ export default function AboutPage() {
               </span>
               <span>Licença MIT</span>
             </p>
+            <a
+              href={COMMUNITY_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="mt-6 inline-block rounded-full bg-primary px-5 py-2.5 text-[13px] font-semibold text-white"
+            >
+              Acesse nossa comunidade no WhatsApp
+            </a>
           </div>
         </section>
 
