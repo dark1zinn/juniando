@@ -23,7 +23,57 @@ Desenhadas no Paper: [ver o arquivo "Juniando"](https://app.paper.design/file/01
 
 ## Como contribuir
 
-Veja o [CONTRIBUTING.md](CONTRIBUTING.md) e as [issues abertas](https://github.com/ilucaslima/juniando/issues).
+Você não precisa de permissão de escrita no repositório: o trabalho é feito em um fork e enviado por pull request (PR).
+
+### 1. Escolha uma issue
+
+Veja as [issues abertas](https://github.com/ilucaslima/juniando/issues) e comente naquela que quer fazer, para evitar trabalho duplicado. Confira o campo "Depende de": as issues citadas ali precisam estar concluídas antes. Para começar, veja a #1 e a #2.
+
+### 2. Faça um fork e clone
+
+Clique em **Fork** no topo desta página. Depois clone o **seu** fork, trocando `SEU-USUARIO`:
+
+```bash
+git clone https://github.com/SEU-USUARIO/juniando.git
+cd juniando
+git remote add upstream https://github.com/ilucaslima/juniando.git
+```
+
+### 3. Crie uma branch
+
+Parta sempre da `main` atualizada, com uma branch por issue:
+
+```bash
+git checkout main
+git pull upstream main
+git checkout -b feat/2-projeto-nextjs
+```
+
+Use o número da issue no nome. Prefixos: `feat/` para funcionalidade, `fix/` para correção, `docs/` para documentação e `chore/` para configuração.
+
+### 4. Faça as alterações
+
+Atenda aos itens da checklist da issue. Faça commits pequenos, no formato `tipo: descrição`:
+
+```bash
+git add caminho/dos/arquivos
+git commit -m "feat: cria o projeto Next.js"
+git push -u origin feat/2-projeto-nextjs
+```
+
+Nunca envie senhas, chaves ou arquivos `.env`. Use `.env.example` com valores fictícios.
+
+### 5. Abra o pull request
+
+No GitHub, clique em **Compare & pull request**, com destino na `main` de `ilucaslima/juniando`. Na descrição:
+
+- escreva `Closes #2` (com o número da sua issue), para linkar o PR e fechar a issue quando ele for aceito. Se o PR resolver só uma parte, use `Refs #2`;
+- explique o que mudou e como testar;
+- em mudanças de tela, anexe capturas.
+
+### 6. Acompanhe a revisão
+
+Se pedirem ajustes, faça novos commits na mesma branch e dê `git push`. O PR é atualizado sozinho.
 
 ## Licença
 
