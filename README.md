@@ -19,7 +19,7 @@ O projeto está no começo: as telas estão sendo desenhadas, `frontend/` tem s�
 
 ## Como rodar o front-end
 
-Você precisa do Node.js 20.9 ou mais recente.
+Você precisa do Node.js 24 ou mais recente (recomendado), 22.13+ ou 20.19+. Nas versões 20 e 22, o `npm install` pode mostrar avisos `EBADENGINE`, que não impedem o uso.
 
 ```bash
 cd frontend
