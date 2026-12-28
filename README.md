@@ -16,7 +16,6 @@ O projeto está no começo: as telas estão sendo desenhadas e **ainda não há 
 
 - `frontend/`: aplicação Next.js
 - `backend/`: API Express.js
-- `docs/`: [decisões e pendências](docs/pendencias.md)
 
 ## Telas
 
