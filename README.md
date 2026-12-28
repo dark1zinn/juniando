@@ -20,7 +20,7 @@ O projeto está no começo: as telas estão sendo desenhadas e **ainda não há 
 
 ## Telas
 
-Desenhadas no Paper. O link de visualização será publicado aqui em breve.
+Desenhadas no Paper: [ver o arquivo "Juniando"](https://app.paper.design/file/01MAX7W9B0SEW5A1M8EHBEP7MW/Pa1).
 
 ## Como contribuir
 
